@@ -82,6 +82,23 @@ table{font-size:13px}
   h2{font-size:21px}
   h3{font-size:17px}
 }
+
+/* Header menu v2: larger typography, two rows */
+.main-nav{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:4px 20px 10px}
+.nav-group{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;padding:3px 0}
+.nav-group + .nav-group{border-left:none;padding-left:0;border-top:1px solid rgba(255,255,255,.22);margin-top:2px;padding-top:5px}
+.nav-label{display:inline;text-transform:none;letter-spacing:0;opacity:1;font-size:19px;font-weight:700;margin-right:2px;white-space:nowrap}
+.nav-label::after{content:':'}
+.tab{font-size:19px;font-weight:500;padding:4px 10px;line-height:1.3}
+.tab.active{font-weight:700}
+.site-header .brand{font-size:20px;font-weight:800}
+.cta-btn{font-size:14px;padding:7px 13px}
+@media(max-width:700px){
+  .main-nav{padding:2px 12px 8px}
+  .nav-group{gap:2px 5px}
+  .nav-label{display:inline;font-size:15px}
+  .tab{font-size:15px;padding:3px 7px}
+}
 </style>
 </head>
 <body>
@@ -95,11 +112,11 @@ table{font-size:13px}
   </div>
   <nav class='wrap main-nav' aria-label='Навигация'>
     <div class='nav-group'>
-      <span class='nav-label'>Вычеты</span>
+      <span class='nav-label'>Возврат налога</span>
       <a class='tab' href='lechenie.html'>Лечение</a> <a class='tab' href='kvartira.html'>Квартира</a> <a class='tab' href='obuchenie.html'>Обучение</a> <a class='tab' href='ipoteka.html'>Ипотека</a> <a class='tab' href='deti.html'>Дети</a> <a class='tab' href='zuby.html'>Зубы</a> <a class='tab' href='sport.html'>Спорт</a> <a class='tab' href='pensioner.html'>Пенсионеру</a>
     </div>
     <div class='nav-group'>
-      <span class='nav-label'>Сервисы</span>
+      <span class='nav-label'>Дополнительные сервисы</span>
       <a class='tab' href='samozanyatost.html'>Самозанятость</a> <a class='tab active' href='ip.html' aria-current='page'>ИП</a> <a class='tab' href='3-ndfl.html' title='Как заполнять налоговую декларацию'>3-НДФЛ</a>
     </div>
   </nav>
