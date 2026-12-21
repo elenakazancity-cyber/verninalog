@@ -3,6 +3,7 @@
 
 ## Страницы
 - [Главная](https://elenakazancity-cyber.github.io/verninalog/): лимиты, как это работает, FAQ
+- [Тарифы и цены](https://elenakazancity-cyber.github.io/verninalog/tarify.html): гайд, консультация, проверка, 3-НДФЛ, «под ключ»
 - [Вычет за лечение](https://elenakazancity-cyber.github.io/verninalog/lechenie): документы и пошаговая инструкция
 - [Вычет за квартиру](https://elenakazancity-cyber.github.io/verninalog/kvartira): имущественный вычет и ипотека
 - [Вычет за обучение](https://elenakazancity-cyber.github.io/verninalog/obuchenie): своё обучение и обучение детей
