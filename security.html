@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<meta name='color-scheme' content='light'>
+<meta name='referrer' content='strict-origin-when-cross-origin'>
+<meta http-equiv='Content-Security-Policy' content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Безопасность и защита данных — Верни свои налоги</title>
+<meta name='description' content="Как мы защищаем данные клиентов: не просим пароли и коды, оплата только через ЮKassa, документы — с ограниченным доступом. Правила безопасности и защита от мошенников.">
+<link rel='canonical' href='https://elenakazancity-cyber.github.io/verninalog/security.html'>
+<meta name='robots' content='index,follow'>
+<meta property='og:title' content="Безопасность и защита данных — Верни свои налоги">
+<meta property='og:description' content="Не просим пароли и коды, оплата только через ЮKassa, документы — с ограниченным доступом. Как защитить себя от мошенников.">
+<meta property='og:type' content='article'>
+<meta property='og:url' content='https://elenakazancity-cyber.github.io/verninalog/security.html'>
+<script type='application/ld+json'>{"@context":"https://schema.org","@type":"WebPage","name":"Безопасность и защита данных — Верни свои налоги","description":"Как мы защищаем данные клиентов и как не стать жертвой мошенников: правила безопасности сайта, бота и платежей.","inLanguage":"ru","url":"https://elenakazancity-cyber.github.io/verninalog/security.html"}</script>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;background:#f4f5f7;color:#1a1a1a;line-height:1.65}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.site-header{background:#0f766e;color:#fff;padding:14px 0}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between}
+.brand{color:#fff;text-decoration:none;font-weight:800;font-size:18px}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.links a{color:#fff;text-decoration:none;font-size:14px;opacity:.95}
+.links a:hover{text-decoration:underline}
+main.wrap{padding:24px 20px 60px}
+.card{background:#fff;border-radius:12px;padding:22px 26px;margin:18px 0;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+h1{font-size:26px;margin:0 0 10px}
+h2{font-size:20px;color:#0f766e;margin:22px 0 10px}
+h3{font-size:16px;margin:16px 0 6px}
+.lead{font-size:17px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}
+th,td{border:1px solid #d9e2e1;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#eef6f5}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:14px 0}
+.calc label{display:flex;flex-direction:column;font-size:13px;gap:4px;color:#333}
+.calc input{width:100%;padding:8px 10px;border:1px solid #cbd5d4;border-radius:8px;font-size:15px}
+.calc-result{margin-top:14px}
+.calc-row{margin:4px 0;font-size:15px}
+.calc-big{font-size:20px;font-weight:800;color:#0f766e;margin-top:8px}
+.calc-break{font-size:13px;color:#555;margin-top:8px}
+.calc-note{font-size:12px;color:#666;margin-top:10px}
+.btn{display:inline-block;background:#0f766e;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:700}
+.btn-light{background:#e6f0ef;color:#0f766e}
+.cta-card{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:12px;padding:20px 24px;margin:18px 0}
+.note{background:#fff8e1;border-left:4px solid #f59e0b;padding:10px 14px;border-radius:8px;font-size:13px}
+.site-footer{background:#0f172a;color:#cbd5e1;padding:24px 0;font-size:13px}
+.site-footer a{color:#cbd5e1}
+@media(max-width:600px){.links{font-size:13px}}
+
+/* Sticky top menu */
+.site-header{position:sticky;top:0;z-index:1000;background:#0f766e;color:#fff;padding:0!important;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.site-header .wrap{max-width:1080px}
+.header-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px 4px;flex-wrap:wrap}
+.site-header .brand{font-size:18px}
+.header-cta{display:flex;gap:8px;flex-wrap:wrap}
+.cta-btn{display:inline-block;background:rgba(255,255,255,.16);color:#fff;padding:6px 12px;border-radius:8px;text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap;border:1px solid rgba(255,255,255,.25)}
+.cta-btn:hover{background:rgba(255,255,255,.28);color:#fff}
+.cta-btn.cta-primary{background:#fff;color:#0f766e;border-color:#fff}
+.cta-btn.cta-primary:hover{background:#e6f0ef;color:#0f766e}
+.main-nav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:2px 20px 10px}
+.nav-group{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.nav-group + .nav-group{border-left:1px solid rgba(255,255,255,.25);padding-left:16px}
+.nav-label{font-size:10px;text-transform:uppercase;letter-spacing:.08em;opacity:.75;margin-right:2px;font-weight:700}
+.tab{display:inline-block;padding:5px 10px;border-radius:999px;color:#fff;text-decoration:none;font-size:13px;line-height:1.3;white-space:nowrap;opacity:.92;border:1px solid transparent}
+.tab:hover{background:rgba(255,255,255,.16);opacity:1}
+.tab.active{background:#fff;color:#0f766e;font-weight:700;opacity:1}
+.tab:focus-visible,.cta-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(max-width:700px){
+  .header-top{padding:8px 12px 2px}
+  .main-nav{padding:0 12px 8px;gap:4px 10px}
+  .nav-group + .nav-group{border-left:none;padding-left:0}
+  .nav-label{display:none}
+  .tab{font-size:12px;padding:4px 8px}
+  .cta-btn{font-size:12px;padding:5px 9px}
+}
+
+/* Typography hierarchy: smaller body, larger bolder headings */
+body{font-size:15px;line-height:1.6}
+p,li{font-size:15px}
+h1{font-size:34px;font-weight:800;line-height:1.2;margin:0 0 14px;letter-spacing:-0.01em}
+h2{font-size:24px;font-weight:800;line-height:1.25;margin:26px 0 12px}
+h3{font-size:19px;font-weight:700;line-height:1.3;margin:18px 0 8px}
+.lead{font-size:16px}
+table{font-size:13px}
+@media(max-width:700px){
+  body{font-size:14.5px}
+  p,li{font-size:14.5px}
+  h1{font-size:27px}
+  h2{font-size:21px}
+  h3{font-size:17px}
+}
+
+/* Header menu v2: larger typography, two rows */
+.main-nav{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:4px 20px 10px}
+.nav-group{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;padding:3px 0}
+.nav-group + .nav-group{border-left:none;padding-left:0;border-top:1px solid rgba(255,255,255,.22);margin-top:2px;padding-top:5px}
+.nav-label{display:inline;text-transform:none;letter-spacing:0;opacity:1;font-size:19px;font-weight:700;margin-right:2px;white-space:nowrap}
+.nav-label::after{content:':'}
+.tab{font-size:19px;font-weight:500;padding:4px 10px;line-height:1.3}
+.tab.active{font-weight:700}
+.site-header .brand{font-size:20px;font-weight:800}
+.cta-btn{font-size:14px;padding:7px 13px}
+@media(max-width:700px){
+  .main-nav{padding:2px 12px 8px}
+  .nav-group{gap:2px 5px}
+  .nav-label{display:inline;font-size:15px}
+  .tab{font-size:15px;padding:3px 7px}
+}
+
+/* Brand plate */
+.site-header .brand{display:inline-flex;align-items:center;gap:8px;background:#2563eb;color:#fff!important;padding:7px 16px;border-radius:10px;font-size:24px;font-weight:800;line-height:1.1;letter-spacing:-0.01em;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.18)}
+.site-header .brand:hover{background:#1d4ed8}
+@media(max-width:700px){.site-header .brand{font-size:18px;padding:5px 10px;border-radius:8px}}
+
+/* Brand plate v2: gradient + ruble icon, black text */
+.site-header .brand{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#60a5fa,#22d3ee)!important;color:#0b1220!important;padding:6px 18px 6px 10px;border-radius:14px;font-size:28px!important;font-weight:800;line-height:1.1;letter-spacing:-0.01em;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.35)}
+.site-header .brand:hover{background:linear-gradient(135deg,#4f9cf0,#16c7e3)!important}
+.brand-ic{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#fff;color:#0b1220;font-size:20px;font-weight:800;line-height:1;flex:none}
+@media(max-width:700px){.site-header .brand{font-size:20px!important;padding:4px 12px 4px 6px;border-radius:10px;gap:6px}.brand-ic{width:26px;height:26px;font-size:15px}}
+
+/* Header blue theme */
+.site-header{background:#dbeafe!important;color:#1e3a8a!important;box-shadow:0 2px 12px rgba(23,37,84,.18)!important}
+.site-header .brand{box-shadow:0 4px 14px rgba(23,37,84,.22)!important}
+.header-cta .cta-btn{background:#fff!important;color:#1d4ed8!important;border:1px solid #93c5fd!important}
+.header-cta .cta-btn:hover{background:#eff6ff!important;color:#1d4ed8!important}
+.header-cta .cta-btn.cta-primary{background:#1d4ed8!important;color:#fff!important;border-color:#1d4ed8!important}
+.header-cta .cta-btn.cta-primary:hover{background:#1e40af!important;color:#fff!important}
+.nav-label{color:#1e3a8a!important;opacity:1!important}
+.nav-group + .nav-group{border-top-color:rgba(30,58,138,.25)!important}
+.tab{color:#1d4ed8!important;opacity:1!important}
+.tab:hover{background:rgba(29,78,216,.12)!important;color:#1e40af!important}
+.tab.active{background:#1d4ed8!important;color:#fff!important}
+
+/* Footer legal links */
+.footer-links{display:flex;flex-wrap:wrap;gap:6px 14px;margin:12px 0 8px}
+.footer-links a{color:#93c5fd;text-decoration:none;font-size:13px}
+.footer-links a:hover{text-decoration:underline}
+.footer-copy{opacity:.75;font-size:12px;margin:6px 0 0}
+
+/* Header teal restore + blue menu text */
+.site-header{background:#0f766e!important;color:#fff!important;box-shadow:0 2px 10px rgba(0,0,0,.18)!important}
+.header-cta .cta-btn{background:rgba(255,255,255,.16)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important}
+.header-cta .cta-btn:hover{background:rgba(255,255,255,.28)!important;color:#fff!important}
+.header-cta .cta-btn.cta-primary{background:#fff!important;color:#0f766e!important;border-color:#fff!important}
+.header-cta .cta-btn.cta-primary:hover{background:#e6f0ef!important;color:#0f766e!important}
+.nav-label{color:#bfdbfe!important;opacity:1!important}
+.nav-group + .nav-group{border-top-color:rgba(255,255,255,.22)!important}
+.tab{color:#bfdbfe!important;font-weight:600!important;opacity:1!important}
+.tab:hover{background:rgba(255,255,255,.16)!important;color:#fff!important}
+.tab.active{background:#1d4ed8!important;color:#fff!important;font-weight:700!important}
+
+/* Compact header */
+.site-header .header-top{padding:6px 20px 2px!important}
+.site-header .brand{padding:4px 14px 4px 8px!important}
+.site-header .main-nav{padding:0 20px 6px!important;gap:0!important}
+.site-header .nav-group{padding:0!important;gap:0 6px!important;flex-wrap:nowrap!important;overflow-x:auto!important;-ms-overflow-style:none;scrollbar-width:none}
+.site-header .nav-group::-webkit-scrollbar{display:none}
+.site-header .nav-group + .nav-group{margin-top:0!important;padding-top:2px!important}
+.site-header .nav-label{line-height:1.2!important}
+.site-header .tab{padding:2px 8px!important;line-height:1.2!important}
+@media(max-width:700px){
+  .site-header .header-top{padding:5px 12px 2px!important}
+  .site-header .main-nav{padding:0 12px 5px!important}
+  .site-header .tab{font-size:15px!important;padding:2px 6px!important}
+}
+
+/* Menu group labels black */
+.site-header .nav-label{color:#0b1220!important;opacity:1!important}
+
+/* Home hero v2 */
+.hero{position:relative;overflow:hidden;border-radius:24px;margin:6px 0 18px;padding:46px 44px;color:#fff;background:radial-gradient(900px 420px at 85% 10%, rgba(34,211,238,.28), transparent 60%), linear-gradient(135deg,#073c3a 0%,#0f766e 55%,#0e7490 100%);box-shadow:0 18px 50px rgba(7,60,58,.28)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:34px;align-items:center}
+.hero-eyebrow{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.hero h1{color:#fff;font-size:46px;line-height:1.08;font-weight:800;margin:0 0 16px;letter-spacing:-.02em}
+.hero-sub{font-size:18px;line-height:1.55;color:rgba(255,255,255,.92);margin:0 0 22px;max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 22px}
+.hero-btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:12px;font-weight:800;font-size:16px;text-decoration:none;line-height:1.2;border:1px solid transparent}
+.hero-btn-primary{background:#fff;color:#0f766e}
+.hero-btn-primary:hover{background:#e6f0ef;color:#0f766e}
+.hero-btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.45)}
+.hero-btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff}
+.hero-points{display:flex;flex-wrap:wrap;gap:8px 10px;padding:0;margin:0;list-style:none}
+.hero-points li{font-size:13px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);color:#fff}
+.hero-visual{display:flex;justify-content:center}
+.refund-card{width:100%;max-width:330px;background:#fff;color:#0b1220;border-radius:18px;padding:22px 22px 18px;box-shadow:0 18px 44px rgba(0,0,0,.28);transform:rotate(1.5deg)}
+.refund-label{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:#64748b;font-weight:700}
+.refund-sum{font-size:36px;font-weight:800;color:#0f766e;margin:6px 0 4px;line-height:1.1}
+.refund-caption{font-size:13px;color:#475569;margin-bottom:14px}
+.refund-row{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:7px 0;border-top:1px dashed #e2e8f0;color:#334155}
+.refund-row b{color:#0f172a}
+.refund-bar{height:8px;border-radius:999px;background:#e2e8f0;margin:14px 0 8px;overflow:hidden}
+.refund-bar span{display:block;height:100%;width:72%;background:linear-gradient(90deg,#2563eb,#22d3ee);border-radius:999px}
+.refund-note{font-size:11px;color:#64748b}
+.advantages{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 8px}
+.adv{background:#fff;border-radius:16px;padding:18px 18px 16px;box-shadow:0 1px 4px rgba(0,0,0,.08);border:1px solid #eef2f1}
+.adv-icon{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#e6f4f1;color:#0f766e;margin-bottom:10px}
+.adv-icon svg{width:22px;height:22px}
+.adv h3{font-size:16px;margin:0 0 5px;font-weight:800}
+.adv p{font-size:13.5px;margin:0;color:#475569;line-height:1.45}
+.fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.fit-tile{display:flex;flex-direction:column;gap:4px;text-decoration:none;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;background:#fbfdfd;transition:border-color .15s,box-shadow .15s,transform .15s}
+.fit-tile:hover{border-color:#0f766e;box-shadow:0 6px 18px rgba(15,118,110,.12);transform:translateY(-1px)}
+.fit-name{font-weight:800;color:#0f766e;font-size:16px}
+.fit-sum{font-size:12.5px;color:#475569}
+#calculator-card{scroll-margin-top:130px}
+@media(max-width:960px){
+  .hero{padding:34px 26px}
+  .hero-grid{grid-template-columns:1fr;gap:24px}
+  .hero h1{font-size:34px}
+  .refund-card{transform:none;max-width:360px}
+  .advantages{grid-template-columns:repeat(2,1fr)}
+  .fit-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .hero{padding:26px 18px;border-radius:18px}
+  .hero h1{font-size:28px}
+  .hero-sub{font-size:15.5px}
+  .advantages{grid-template-columns:1fr}
+  .fit-grid{grid-template-columns:1fr}
+}
+
+/* Header nav overflow fix */
+.site-header .main-nav{min-width:0!important;max-width:100%!important;overflow:hidden!important}
+.site-header .nav-group{min-width:0!important;max-width:100%!important}
+
+/* Compact footer */
+.site-footer{padding:16px 0 14px!important;line-height:1.4!important}
+.site-footer p{margin:3px 0!important;line-height:1.4!important}
+.site-footer .footer-links{display:flex;flex-wrap:wrap;gap:2px 12px!important;margin:5px 0 3px!important;line-height:1.35!important}
+.site-footer .footer-links a{font-size:12.5px!important;line-height:1.35!important}
+.site-footer .footer-copy{font-size:11.5px!important;line-height:1.35!important;margin:2px 0 0!important}
+@media(max-width:700px){
+  .site-footer{padding:14px 0 12px!important}
+  .site-footer .footer-links{gap:2px 10px!important}
+}
+
+/* Header modern hero style */
+.site-header{background:radial-gradient(900px 380px at 88% 0%, rgba(34,211,238,.30), transparent 62%), linear-gradient(135deg,#073c3a 0%,#0f766e 55%,#0e7490 100%)!important;color:#fff!important;border-bottom:1px solid rgba(255,255,255,.12)!important;box-shadow:0 10px 30px rgba(7,60,58,.28)!important}
+.site-header .header-top{padding:8px 20px 3px!important;gap:14px!important}
+.site-header .brand{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.24)!important;box-shadow:0 6px 20px rgba(0,0,0,.15)!important;padding:5px 16px 5px 6px!important;border-radius:14px!important;color:#fff!important;font-size:27px!important;gap:10px!important;letter-spacing:-.02em!important;text-shadow:0 2px 10px rgba(0,0,0,.18)}
+.site-header .brand:hover{background:rgba(255,255,255,.16)!important}
+.site-header .brand-ic{width:36px!important;height:36px!important;background:linear-gradient(135deg,#60a5fa,#22d3ee)!important;color:#062a2a!important;font-size:20px!important;box-shadow:0 6px 18px rgba(34,211,238,.35)!important;border:1px solid rgba(255,255,255,.45)!important}
+.header-cta .cta-btn{background:rgba(255,255,255,.10)!important;color:#fff!important;border:1px solid rgba(255,255,255,.38)!important;padding:9px 16px!important;border-radius:12px!important;font-size:15px!important;font-weight:700!important;transition:background .15s,border-color .15s,transform .15s}
+.header-cta .cta-btn:hover{background:rgba(255,255,255,.20)!important;border-color:rgba(255,255,255,.6)!important;color:#fff!important}
+.header-cta .cta-btn.cta-primary{background:#fff!important;color:#0b4f4a!important;border-color:#fff!important;font-weight:800!important;box-shadow:0 6px 18px rgba(0,0,0,.18)!important}
+.header-cta .cta-btn.cta-primary:hover{background:#e6f7f4!important;color:#073c3a!important}
+.site-header .main-nav{padding:1px 20px 8px!important;gap:0!important}
+.site-header .nav-group{padding:0!important;gap:0 6px!important}
+.site-header .nav-group + .nav-group{border-top:1px solid rgba(255,255,255,.16)!important;margin-top:3px!important;padding-top:4px!important}
+.site-header .nav-label{display:inline-block!important;background:rgba(255,255,255,.93)!important;color:#0b1220!important;font-size:12px!important;font-weight:800!important;letter-spacing:.06em!important;text-transform:uppercase!important;padding:3px 10px!important;border-radius:999px!important;line-height:1.35!important;white-space:nowrap!important;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.site-header .tab{color:#bfdbfe!important;font-weight:600!important;font-size:19px!important;padding:2px 9px!important;line-height:1.2!important;border-radius:999px!important;transition:background .15s,color .15s}
+.site-header .tab:hover{background:rgba(255,255,255,.16)!important;color:#fff!important}
+.site-header .tab.active{background:linear-gradient(135deg,#1d4ed8,#2563eb)!important;color:#fff!important;font-weight:700!important;box-shadow:0 4px 12px rgba(29,78,216,.38)!important}
+@media(max-width:700px){
+  .site-header .header-top{padding:6px 12px 3px!important;gap:8px!important}
+  .site-header .brand{font-size:20px!important;gap:7px!important;padding:4px 11px 4px 5px!important;border-radius:11px!important}
+  .site-header .brand-ic{width:28px!important;height:28px!important;font-size:16px!important}
+  .header-cta .cta-btn{font-size:12.5px!important;padding:7px 10px!important;border-radius:10px!important}
+  .site-header .main-nav{padding:0 12px 6px!important}
+  .site-header .nav-label{font-size:10px!important;padding:2px 7px!important}
+  .site-header .tab{font-size:15px!important;padding:2px 7px!important}
+}
+
+/* Header modern compact tune */
+.site-header .header-top{padding:6px 20px 2px!important;gap:12px!important}
+.site-header .brand{padding:4px 14px 4px 5px!important;gap:9px!important}
+.site-header .brand-ic{width:32px!important;height:32px!important;font-size:18px!important}
+.header-cta .cta-btn{padding:8px 15px!important;font-size:14.5px!important}
+.site-header .main-nav{padding:0 20px 6px!important}
+.site-header .nav-group + .nav-group{margin-top:2px!important;padding-top:3px!important}
+.site-header .nav-label{font-size:11.5px!important;padding:2px 9px!important}
+.site-header .tab{padding:1px 8px!important}
+@media(max-width:700px){
+  .site-header .header-top{padding:5px 12px 2px!important;gap:6px!important}
+  .site-header .brand{font-size:19px!important;padding:3px 10px 3px 4px!important;gap:6px!important}
+  .site-header .brand-ic{width:25px!important;height:25px!important;font-size:14px!important}
+  .header-cta .cta-btn{font-size:12px!important;padding:6px 9px!important}
+  .site-header .main-nav{padding:0 12px 5px!important}
+  .site-header .nav-label{font-size:9.5px!important;padding:2px 6px!important}
+  .site-header .tab{font-size:15px!important;padding:1px 6px!important}
+}
+
+/* Security page */
+.sec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0}
+.sec-tile{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:18px 20px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.sec-num{font-size:11px;font-weight:800;letter-spacing:.1em;color:#0f766e;margin-bottom:6px}
+.sec-tile h3{font-size:17px;font-weight:800;margin:0 0 6px;color:#0f172a}
+.sec-tile p{font-size:14px;line-height:1.5;margin:0;color:#475569}
+.sec-list{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin:10px 0}
+@media(max-width:800px){.sec-grid{grid-template-columns:1fr}.sec-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class='site-header' id='site-header'>
+  <div class='wrap header-top'>
+    <a class='brand' href='index.html'><span class='brand-ic'>₽</span><span>Верни свои налоги</span></a>
+    <div class='header-cta'>
+      <a class='cta-btn' href='calculator.html'>Калькулятор</a>
+      <a class='cta-btn cta-primary' href='konsultaciya.html'>Бесплатная консультация</a>
+    </div>
+  </div>
+  <nav class='wrap main-nav' aria-label='Навигация'>
+    <div class='nav-group'>
+      <span class='nav-label'>Возврат налога</span>
+      <a class='tab' href='ipoteka.html'>Ипотека</a> <a class='tab' href='kvartira.html'>Квартира</a> <a class='tab' href='lechenie.html'>Лечение</a> <a class='tab' href='zuby.html'>Зубы</a> <a class='tab' href='obuchenie.html'>Обучение</a> <a class='tab' href='sport.html'>Спорт</a> <a class='tab' href='deti.html'>Дети</a> <a class='tab' href='pensioner.html'>Пенсионеру</a>
+    </div>
+    <div class='nav-group'>
+      <span class='nav-label'>Дополнительные сервисы</span>
+      <a class='tab' href='samozanyatost.html'>Самозанятость</a> <a class='tab' href='ip.html'>ИП</a> <a class='tab' href='3-ndfl.html' title='Как заполнять налоговую декларацию'>3-НДФЛ</a>
+    </div>
+  </nav>
+  <script>
+  (function(){
+    var path = location.pathname.split('/').pop() || 'index.html';
+    var tabs = document.querySelectorAll('.site-header .tab');
+    for (var i = 0; i < tabs.length; i++) {
+      (function(a){
+        if (a.getAttribute('href') === path) { a.classList.add('active'); a.setAttribute('aria-current', 'page'); }
+        a.addEventListener('click', function(){
+          var all = document.querySelectorAll('.site-header .tab');
+          for (var j = 0; j < all.length; j++) { all[j].classList.remove('active'); all[j].removeAttribute('aria-current'); }
+          a.classList.add('active'); a.setAttribute('aria-current', 'page');
+        });
+      })(tabs[i]);
+    }
+  })();
+  </script>
+</header>
+<main class='wrap'>
+<div class='card'><h1>Безопасность и защита данных</h1><p class='lead'>Мы работаем с финансовыми данными и документами клиентов. Поэтому безопасность — часть услуги, а не формальность.</p></div>
+<div class='sec-grid'>
+<div class='sec-tile'><div class='sec-num'>01</div><h3>Никаких паролей</h3><p>Мы никогда не просим пароль от Госуслуг и ЛК ФНС, коды из СМС и CVV/CVC.</p></div>
+<div class='sec-tile'><div class='sec-num'>02</div><h3>Только официальная оплата</h3><p>Оплата — по ссылке ЮKassa; чек самозанятого — в день оплаты. Никаких переводов на «личные карты».</p></div>
+<div class='sec-tile'><div class='sec-num'>03</div><h3>Документы — под защитой</h3><p>Доступ к документам только у исполнителя. Не публикуем и не передаём их третьим лицам.</p></div>
+</div>
+<div class='card'><h2>Что мы никогда не просим</h2><ul><li>пароль от Госуслуг, личного кабинета ФНС или банка;</li><li>коды из СМС и push-уведомлений;</li><li>CVV/CVC и полные данные банковской карты;</li><li>переводить деньги на личную карту или «по номеру телефона» вне официальной оплаты;</li><li>устанавливать приложения и давать удалённый доступ к телефону или компьютеру;</li><li>сообщать данные, которые не нужны для услуги.</li></ul><p>Оплата проходит только через официальную платёжную страницу ЮKassa. Мы не храним данные вашей карты — их обрабатывает ЮKassa.</p></div>
+<div class='card'><h2>Как понять, что это мы</h2><ul><li>Официальные ссылки на сайт, Telegram-канал и бота — в разделе <a href='contacts.html'>«Контакты»</a>. Сверьте ник бота и канала.</li><li>Мы не создаём «других» ботов и каналов и не просим перейти в сторонние мессенджеры.</li><li>Мы не обещаем «гарантированный возврат», не представляемся «сотрудниками ФНС» и не просим оплатить «налог» или «пошлину» на карту.</li><li>Если сомневаетесь — напишите нам через официальный канал и уточните, тот ли это человек.</li></ul></div>
+<div class='card'><h2>Какие данные нам нужны</h2><ul><li>ФИО и контакты: телефон, email, Telegram;</li><li>сведения о доходах и расходах, документы для вычета: справки, договоры, чеки;</li><li>банковские реквизиты для возврата налога — только для декларации;</li><li>переписка по услуге.</li></ul><p>Паспорт запрашиваем только если он нужен для подтверждения родства или договора. Пароли, данные карт и лишние документы нам не нужны. Правовые основания и сроки хранения — в <a href='privacy.html'>Политике конфиденциальности</a> и <a href='consent.html'>Согласии на обработку ПД</a>.</p></div>
+<div class='card'><h2>Как мы защищаем данные</h2><div class='sec-list'>
+<div><b>Доступ.</b> К документам и переписке имеет доступ только исполнитель. Помощники и подрядчики — только при необходимости, с соглашением о конфиденциальности и к ограниченному объёму данных.</div>
+<div><b>Аккаунты.</b> Рабочие аккаунты защищены двухфакторной аутентификацией; пароли и токены не передаются и не публикуются.</div>
+<div><b>Хранение.</b> Документы хранятся в защищённой папке с ограниченным доступом; резервные копии — в защищённом виде.</div>
+<div><b>Расчёты и ИИ.</b> Для расчётов и черновиков используем обезличенные данные: ФИО, паспорта и сканы документов не загружаем в сторонние AI-сервисы.</div>
+<div><b>Сайт.</b> Сайт статический: на нём нет форм ввода, сбора платёжных данных и аналитических cookies. Оплата — на стороне ЮKassa.</div>
+<div><b>Сроки.</b> После завершения услуги и срока хранения документы удаляем или обезличиваем. Вы можете запросить удаление раньше — в порядке, установленном законом.</div>
+<div><b>Третьи лица.</b> Не пересылаем документы в открытые чаты и третьим лицам, кроме случаев, предусмотренных законом, и сервисов, необходимых для услуги (ЮKassa, Telegram, хостинг).</div>
+<div><b>Инциденты.</b> При утечке данных уведомим клиентов и Роскомнадзор в сроки, установленные законом.</div>
+</div><p class='small'>Ни один сервис не может гарантировать абсолютную защиту. Поэтому мы минимизируем объём данных и просим вас соблюдать простые правила ниже.</p></div>
+<div class='card'><h2>Как защитить себя</h2><ul><li>Никому не сообщайте пароли и коды из СМС — даже если звонят «из налоговой», «из банка» или «из сервиса».</li><li>Не отправляйте сканы документов в открытые чаты и соцсети; передавайте их через защищённый канал или архив с паролем.</li><li>Проверяйте адрес сайта и ник бота; не переходите по сокращённым ссылкам от незнакомцев.</li><li>Включите двухфакторную аутентификацию в Telegram, Госуслугах и банке; не используйте одинаковые пароли.</li><li>Не устанавливайте приложения и не давайте удалённый доступ к телефону по просьбе «сотрудника».</li><li>После передачи документов можно удалить сообщения с ними из переписки — копия останется в защищённой папке.</li></ul></div>
+<div class='card'><h2>Если что-то пошло не так</h2><ul><li>Если вы перевели деньги мошенникам или сообщили код — сразу свяжитесь с банком, заблокируйте операцию и обратитесь в полицию. Сохраните скриншоты и чеки.</li><li>Если вам пишут от нашего имени с подозрительным предложением — не отвечайте и пришлите скриншот нам через <a href='contacts.html'>официальные контакты</a>.</li><li>Если вы подозреваете утечку или ошибку в работе с вашими данными — напишите нам. Мы проверим и уведомим клиентов и Роскомнадзор в установленные законом сроки.</li></ul></div>
+<div class='card'><h2>Документы и правила</h2><ul><li><a href='privacy.html'>Политика конфиденциальности</a></li><li><a href='consent.html'>Согласие на обработку персональных данных</a></li><li><a href='terms.html'>Пользовательское соглашение</a></li><li><a href='consumer-rights.html'>Защита прав потребителей</a></li><li><a href='tarify.html'>Тарифы и цены</a></li><li><a href='contacts.html'>Контакты</a></li></ul></div>
+<div class='note'>Эта страница описывает наши правила безопасности и не заменяет закон. Если вы столкнулись с мошенничеством, действуйте по инструкции банка и полиции.</div>
+</main>
+<footer class='site-footer'><div class='wrap'>
+<p><b>Верни свои налоги</b> — информационный сервис по налоговым вычетам в РФ.</p>
+<p>Материалы носят информационный характер и не являются налоговой консультацией. Проверяйте данные на nalog.gov.ru.</p>
+<p class='footer-links'>
+<a href='tarify.html'>Тарифы и цены</a>
+<a href='security.html'>Безопасность</a>
+<a href='privacy.html'>Политика конфиденциальности</a>
+<a href='consent.html'>Согласие на обработку ПД</a>
+<a href='terms.html'>Пользовательское соглашение</a>
+<a href='consumer-rights.html'>Защита прав потребителей</a>
+<a href='contacts.html'>Контакты</a>
+</p>
+<p class='footer-copy'>© 2027 «Верни свои налоги». Все права защищены.</p>
+</div></footer>
+</body>
+</html>
