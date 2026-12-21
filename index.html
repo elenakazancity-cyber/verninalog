@@ -170,6 +170,62 @@ table{font-size:13px}
 
 /* Menu group labels black */
 .site-header .nav-label{color:#0b1220!important;opacity:1!important}
+
+/* Home hero v2 */
+.hero{position:relative;overflow:hidden;border-radius:24px;margin:6px 0 18px;padding:46px 44px;color:#fff;background:radial-gradient(900px 420px at 85% 10%, rgba(34,211,238,.28), transparent 60%), linear-gradient(135deg,#073c3a 0%,#0f766e 55%,#0e7490 100%);box-shadow:0 18px 50px rgba(7,60,58,.28)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:34px;align-items:center}
+.hero-eyebrow{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+.hero h1{color:#fff;font-size:46px;line-height:1.08;font-weight:800;margin:0 0 16px;letter-spacing:-.02em}
+.hero-sub{font-size:18px;line-height:1.55;color:rgba(255,255,255,.92);margin:0 0 22px;max-width:560px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 22px}
+.hero-btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:12px;font-weight:800;font-size:16px;text-decoration:none;line-height:1.2;border:1px solid transparent}
+.hero-btn-primary{background:#fff;color:#0f766e}
+.hero-btn-primary:hover{background:#e6f0ef;color:#0f766e}
+.hero-btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.45)}
+.hero-btn-ghost:hover{background:rgba(255,255,255,.18);color:#fff}
+.hero-points{display:flex;flex-wrap:wrap;gap:8px 10px;padding:0;margin:0;list-style:none}
+.hero-points li{font-size:13px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);color:#fff}
+.hero-visual{display:flex;justify-content:center}
+.refund-card{width:100%;max-width:330px;background:#fff;color:#0b1220;border-radius:18px;padding:22px 22px 18px;box-shadow:0 18px 44px rgba(0,0,0,.28);transform:rotate(1.5deg)}
+.refund-label{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:#64748b;font-weight:700}
+.refund-sum{font-size:36px;font-weight:800;color:#0f766e;margin:6px 0 4px;line-height:1.1}
+.refund-caption{font-size:13px;color:#475569;margin-bottom:14px}
+.refund-row{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:7px 0;border-top:1px dashed #e2e8f0;color:#334155}
+.refund-row b{color:#0f172a}
+.refund-bar{height:8px;border-radius:999px;background:#e2e8f0;margin:14px 0 8px;overflow:hidden}
+.refund-bar span{display:block;height:100%;width:72%;background:linear-gradient(90deg,#2563eb,#22d3ee);border-radius:999px}
+.refund-note{font-size:11px;color:#64748b}
+.advantages{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 8px}
+.adv{background:#fff;border-radius:16px;padding:18px 18px 16px;box-shadow:0 1px 4px rgba(0,0,0,.08);border:1px solid #eef2f1}
+.adv-icon{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#e6f4f1;color:#0f766e;margin-bottom:10px}
+.adv-icon svg{width:22px;height:22px}
+.adv h3{font-size:16px;margin:0 0 5px;font-weight:800}
+.adv p{font-size:13.5px;margin:0;color:#475569;line-height:1.45}
+.fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.fit-tile{display:flex;flex-direction:column;gap:4px;text-decoration:none;border:1px solid #e2e8f0;border-radius:14px;padding:14px 16px;background:#fbfdfd;transition:border-color .15s,box-shadow .15s,transform .15s}
+.fit-tile:hover{border-color:#0f766e;box-shadow:0 6px 18px rgba(15,118,110,.12);transform:translateY(-1px)}
+.fit-name{font-weight:800;color:#0f766e;font-size:16px}
+.fit-sum{font-size:12.5px;color:#475569}
+#calculator-card{scroll-margin-top:130px}
+@media(max-width:960px){
+  .hero{padding:34px 26px}
+  .hero-grid{grid-template-columns:1fr;gap:24px}
+  .hero h1{font-size:34px}
+  .refund-card{transform:none;max-width:360px}
+  .advantages{grid-template-columns:repeat(2,1fr)}
+  .fit-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .hero{padding:26px 18px;border-radius:18px}
+  .hero h1{font-size:28px}
+  .hero-sub{font-size:15.5px}
+  .advantages{grid-template-columns:1fr}
+  .fit-grid{grid-template-columns:1fr}
+}
+
+/* Header nav overflow fix */
+.site-header .main-nav{min-width:0!important;max-width:100%!important;overflow:hidden!important}
+.site-header .nav-group{min-width:0!important;max-width:100%!important}
 </style>
 </head>
 <body>
@@ -209,8 +265,43 @@ table{font-size:13px}
   </script>
 </header>
 <main class='wrap'>
-<div class='card'><h1>Сколько вам вернёт налоговая?</h1><p class='lead'>Рассчитайте ориентировочную сумму возврата налогового вычета за 10 секунд.</p></div>
-<div class='card'><h2>Калькулятор налогового вычета</h2>
+<section class='hero'>
+<div class='hero-grid'>
+<div class='hero-copy'>
+<span class='hero-eyebrow'>Налоговые вычеты · 2026</span>
+<h1>Сколько вам вернёт налоговая?</h1>
+<p class='hero-sub'>Верните до 260 000 ₽ за покупку квартиры и до 19 500 ₽ в год за лечение, обучение и спорт. Рассчитайте свою сумму за 10 секунд.</p>
+<div class='hero-actions'>
+<a class='hero-btn hero-btn-primary' href='#calculator-card'>Рассчитать вычет</a>
+<a class='hero-btn hero-btn-ghost' href='konsultaciya.html'>Бесплатная консультация</a>
+</div>
+<ul class='hero-points'>
+<li>Квартира — до 260 000 ₽</li>
+<li>Соцвычеты — до 19 500 ₽ в год</li>
+<li>Срок давности — 3 года</li>
+<li>Консультация — 0 ₽</li>
+</ul>
+</div>
+<div class='hero-visual'>
+<div class='refund-card'>
+<div class='refund-label'>Пример вычета</div>
+<div class='refund-sum'>33 800 ₽</div>
+<div class='refund-caption'>к возврату НДФЛ за год</div>
+<div class='refund-row'><span>Лечение и обучение</span><b>150 000 ₽</b></div>
+<div class='refund-row'><span>Обучение ребёнка</span><b>110 000 ₽</b></div>
+<div class='refund-bar'><span></span></div>
+<div class='refund-note'>Расчёт ориентировочный · ставка 13%</div>
+</div>
+</div>
+</div>
+</section>
+<section class='advantages'>
+<div class='adv'><div class='adv-icon'><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M20 6 9 17l-5-5'/></svg></div><h3>Онлайн и без визитов</h3><p>Документы — в мессенджере, декларация — в личном кабинете ФНС.</p></div>
+<div class='adv'><div class='adv-icon'><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 7h16v12H4z'/><path d='M9 7V4h6v3'/></svg></div><h3>Под ключ</h3><p>От проверки документов до зачисления денег на счёт.</p></div>
+<div class='adv'><div class='adv-icon'><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 3h9l4 4v14H6z'/><path d='M9 12h6M9 16h6'/></svg></div><h3>Проверяем лимиты</h3><p>Найдём максимум и подскажем, каких документов не хватает.</p></div>
+<div class='adv'><div class='adv-icon'><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 3 4 6v6c0 5 3.5 7.5 8 9 4.5-1.5 8-4 8-9V6z'/><path d='M9 12l2 2 4-4'/></svg></div><h3>Честно и без навязывания</h3><p>Прозрачные цены, без скрытых платежей и обещаний «миллиона».</p></div>
+</section>
+<div class='card' id='calculator-card'><h2>Калькулятор налогового вычета</h2>
 <div id='calc' class='calc'>
 <div class='calc-grid'>
 <label>Годовой доход, ₽<input id='income' type='number' min='0' step='1000' value='1000000'></label>
@@ -236,11 +327,20 @@ table{font-size:13px}
 <p class='calc-note'>Расчёт ориентировочный. Не является налоговой консультацией.</p>
 </div>
 </div>
-<div class='card'><h2>Какие бывают вычеты</h2><ul><li><a href='lechenie.html'>Вычет за лечение</a> — до 19 500 ₽ в год</li><li><a href='kvartira.html'>Вычет при покупке квартиры</a> — до 260 000 ₽</li><li><a href='obuchenie.html'>Вычет за обучение</a> — своё и детей</li><li><a href='ipoteka.html'>Вычет по ипотечным процентам</a> — до 390 000 ₽</li><li><a href='deti.html'>Вычет на детей</a> — 1 400 / 2 800 / 6 000 ₽</li><li><a href='3-ndfl.html'>Как заполнить 3-НДФЛ</a></li><li><a href='samozanyatost.html'>Как оформить самозанятость</a></li>
-<li><a href='zuby.html'>Вычет за лечение зубов</a></li>
-<li><a href='sport.html'>Вычет за спорт и фитнес</a></li>
-<li><a href='pensioner.html'>Налоговый вычет пенсионеру</a></li>
-<li><a href='ip.html'>Как открыть ИП</a></li></ul></div>
+<div class='card'><h2>Какие бывают вычеты</h2>
+<div class='fit-grid'>
+<a class='fit-tile' href='ipoteka.html'><span class='fit-name'>Ипотека</span><span class='fit-sum'>до 390 000 ₽</span></a>
+<a class='fit-tile' href='kvartira.html'><span class='fit-name'>Квартира</span><span class='fit-sum'>до 260 000 ₽</span></a>
+<a class='fit-tile' href='lechenie.html'><span class='fit-name'>Лечение</span><span class='fit-sum'>до 19 500 ₽ в год</span></a>
+<a class='fit-tile' href='zuby.html'><span class='fit-name'>Зубы</span><span class='fit-sum'>лечение и имплантация</span></a>
+<a class='fit-tile' href='obuchenie.html'><span class='fit-name'>Обучение</span><span class='fit-sum'>своё и детей</span></a>
+<a class='fit-tile' href='sport.html'><span class='fit-name'>Спорт и фитнес</span><span class='fit-sum'>в пределах 150 000 ₽</span></a>
+<a class='fit-tile' href='deti.html'><span class='fit-name'>Дети</span><span class='fit-sum'>1 400 / 2 800 / 6 000 ₽</span></a>
+<a class='fit-tile' href='pensioner.html'><span class='fit-name'>Пенсионеру</span><span class='fit-sum'>перенос на 3 года</span></a>
+<a class='fit-tile' href='samozanyatost.html'><span class='fit-name'>Самозанятость</span><span class='fit-sum'>оформить за 10 минут</span></a>
+<a class='fit-tile' href='ip.html'><span class='fit-name'>ИП</span><span class='fit-sum'>как открыть</span></a>
+<a class='fit-tile' href='3-ndfl.html'><span class='fit-name'>3-НДФЛ</span><span class='fit-sum'>как заполнить декларацию</span></a>
+</div></div>
 <div class='card'><h2>Как это работает</h2><ol><li>Рассчитайте вычет в калькуляторе.</li><li>Получите бесплатную консультацию — подскажем, какие документы нужны.</li><li>Подайте декларацию 3-НДФЛ в личном кабинете ФНС — мы сопровождаем.</li></ol></div>
 <div class='card'><h2>Частые вопросы</h2><h3>Сколько можно вернуть за лечение, обучение и спорт?</h3><p>До 19 500 ₽ в год при ставке 13% — в пределах общего социального лимита 150 000 ₽. Дорогостоящее лечение — без лимита.</p><h3>Сколько можно вернуть за квартиру и ипотеку?</h3><p>До 260 000 ₽ за покупку жилья (лимит 2 000 000 ₽) и до 390 000 ₽ по процентам ипотеки (лимит 3 000 000 ₽) при ставке 13%.</p><h3>Сколько времени занимает возврат?</h3><p>Камеральная проверка — до 3 месяцев, перечисление денег — до 1 месяца после положительного решения.</p></div>
 <div class='cta-card'>
