@@ -112,12 +112,18 @@ table{font-size:13px}
 .site-header .brand{display:inline-flex;align-items:center;gap:8px;background:#2563eb;color:#fff!important;padding:7px 16px;border-radius:10px;font-size:24px;font-weight:800;line-height:1.1;letter-spacing:-0.01em;text-decoration:none;box-shadow:0 3px 10px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.18)}
 .site-header .brand:hover{background:#1d4ed8}
 @media(max-width:700px){.site-header .brand{font-size:18px;padding:5px 10px;border-radius:8px}}
+
+/* Brand plate v2: gradient + ruble icon, black text */
+.site-header .brand{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#60a5fa,#22d3ee)!important;color:#0b1220!important;padding:6px 18px 6px 10px;border-radius:14px;font-size:28px!important;font-weight:800;line-height:1.1;letter-spacing:-0.01em;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.35)}
+.site-header .brand:hover{background:linear-gradient(135deg,#4f9cf0,#16c7e3)!important}
+.brand-ic{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#fff;color:#0b1220;font-size:20px;font-weight:800;line-height:1;flex:none}
+@media(max-width:700px){.site-header .brand{font-size:20px!important;padding:4px 12px 4px 6px;border-radius:10px;gap:6px}.brand-ic{width:26px;height:26px;font-size:15px}}
 </style>
 </head>
 <body>
 <header class='site-header' id='site-header'>
   <div class='wrap header-top'>
-    <a class='brand' href='index.html'>Верни свои налоги</a>
+    <a class='brand' href='index.html'><span class='brand-ic'>₽</span><span>Верни свои налоги</span></a>
     <div class='header-cta'>
       <a class='cta-btn' href='calculator.html'>Калькулятор</a>
       <a class='cta-btn cta-primary' href='konsultaciya.html'>Бесплатная консультация</a>
