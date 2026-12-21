@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Sitemap: https://elenakazancity-cyber.github.io/verninalog/sitemap.xml
+
+User-agent: YandexBot
+Allow: /
+User-agent: GPTBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
